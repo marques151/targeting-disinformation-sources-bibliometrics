@@ -28,11 +28,11 @@ Supplementary material for the master's dissertation *Targeting Disinformation S
 
 ## Appendix tables
 
-`appendix_tables/` holds four record-level tables, in UTF-8 CSV, whose summaries are reported in the dissertation. Each keeps the table number it is cited under.
+`appendix_tables/` holds four record-level tables, in UTF-8 CSV, whose summaries are reported in the dissertation. Each file is named after the appendix of the dissertation that summarizes it.
 
 | File | Content | Rows | Summary in the dissertation |
 |---|---|---:|---|
-| `A2_messenger_records.csv` | Q1 records matching the media block only through the truncated term messenger*, with the sense of the term | 38 | Section 2.7 and Appendix A |
+| `A2_messenger_records.csv` | Q1 records matching block O (platforms and media) only through the truncated term messenger*, with the sense of the term | 38 | Section 2.7 and Appendix A |
 | `A6_q5_screening.csv` | Screening of the 50 records retrieved only by the retrieval-control query (Q5) | 50 | Chapter 2 and Appendix A |
 | `A7_eligibility_academic_records.csv` | Eligibility decision for the 32 academic records screened against the inclusion criteria of the qualitative corpus | 32 | Chapter 3 and Appendix A |
 | `C4_disarm_correspondence.csv` | Correspondence between the 22 TTPs of the taxonomy and the techniques of the DISARM Red Framework, version 1.6.1 | 22 | Section 3.6 and Appendix C |
@@ -55,4 +55,4 @@ Marques, T. F. (2026). *Targeting disinformation sources: Tracking hostile netwo
 
 ## License
 
-The search expressions, thesaurus files and appendix tables are released under the Creative Commons Attribution 4.0 International License (`LICENSE`).
+The search expressions, thesaurus files and appendix tables are released under the Creative Commons Attribution 4.0 International License (`LICENSE`); the DISARM technique names in `C4_disarm_correspondence.csv` remain under the license of the DISARM Foundation.

@@ -43,7 +43,7 @@ Record titles and bibliographic data are as indexed by Scopus. DISARM technique 
 
 1. Run the query in Scopus and export its records as CSV, with the bibliographic information and the author keywords.
 2. In VOSviewer, create a map based on bibliographic data, choose co-occurrence of author keywords with full counting, and select the thesaurus file of the query.
-3. Apply the minimum number of occurrences reported for that query in Table A-4 of the dissertation.
+3. Apply the minimum number of occurrences reported for that query in Appendix A of the dissertation (keyword co-occurrence parameters).
 
 The Scopus exports themselves are not redistributed, in line with the Scopus terms of use. Records indexed after 28 September 2026 will change the counts.
 

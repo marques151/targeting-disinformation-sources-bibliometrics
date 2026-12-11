@@ -6,7 +6,7 @@ authors:
   - family-names: Marques
     given-names: Tiago Figueiredo
     affiliation: "Academia da Força Aérea"
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-11"
 license: CC-BY-4.0
 keywords:

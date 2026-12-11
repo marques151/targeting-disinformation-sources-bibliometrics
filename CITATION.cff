@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the archived release and the dissertation."
+title: "Targeting Disinformation Sources: Bibliometric supplementary material (Scopus search expressions and VOSviewer thesaurus files)"
+type: dataset
+authors:
+  - family-names: Marques
+    given-names: Tiago Figueiredo
+    affiliation: "Academia da Força Aérea"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+keywords:
+  - bibliometrics
+  - VOSviewer
+  - thesaurus
+  - Scopus
+  - Telegram
+  - cross-platform
+  - disinformation
+references:
+  - type: thesis
+    title: "Targeting Disinformation Sources: Tracking Hostile Networks from Telegram to Social Media"
+    authors:
+      - family-names: Marques
+        given-names: Tiago Figueiredo
+    institution:
+      name: "Academia da Força Aérea"
+      city: Sintra
+      country: PT
+    year: 2026
+    thesis-type: "Master's dissertation"

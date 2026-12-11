@@ -1,0 +1,9 @@
+{
+  "title": "Targeting Disinformation Sources: Bibliometric supplementary material (Scopus search expressions and VOSviewer thesaurus files)",
+  "upload_type": "dataset",
+  "description": "Supplementary material for the master's dissertation 'Targeting Disinformation Sources: Tracking Hostile Networks from Telegram to Social Media' (Academia da Força Aérea, 2026): the five Scopus search expressions (Q1 to Q5) executed on 28 September 2026 and the five VOSviewer thesaurus files used to build the keyword co-occurrence maps of the bibliometric analysis.",
+  "creators": [{"name": "Marques, Tiago Figueiredo", "affiliation": "Academia da Força Aérea"}],
+  "keywords": ["bibliometrics", "VOSviewer", "thesaurus", "Scopus", "Telegram", "cross-platform", "disinformation"],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

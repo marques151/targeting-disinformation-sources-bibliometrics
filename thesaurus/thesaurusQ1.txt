@@ -1,0 +1,2092 @@
+label	replace by
+blacklivesmatter	#blacklivesmatter
+stop hate for profit	#stophateforprofit
+1-d cnn	1d-cnn
+2016 u.s. election	2016 us election
+2020 u.s. elections	2020 u.s. election
+2020 us election	2020 u.s. election
+2020 us presidential election	2020 u.s. presidential election
+2022-russo-ukrainian conflict	2022 russo-ukrainian conflict
+academic journals	academic journal
+academic library	academic libraries
+accounts	account
+accuracy judgments	accuracy judgment
+accuracy nudges	accuracy nudge
+activisms	activism
+activity based intelligence	activity-based intelligence
+actors	actor
+actor network theory	actor-network theory
+actor–network theory	actor-network theory
+ada-boost	adaboost
+adapters.	adapter
+adversarial attacks	adversarial attack
+adversarial machine learning (aml)	adversarial machine learning
+adversarial machine-learning	adversarial machine learning
+adversarial-machine-learning	adversarial machine learning
+adversarial neural networks	adversarial neural network
+advertisements	advertisement
+affective public	affective publics
+affordance	affordances
+african vultures optimization (avo)	african vulture optimization
+agenda-setting	agenda setting
+agenda-setting theory	agenda setting theory
+agenda building	agenda-building
+agent based model	agent-based modeling
+agent based modeling	agent-based modeling
+agent based models	agent-based modeling
+agent-based model	agent-based modeling
+agent-based model (abm)	agent-based modeling
+agent-based modelling	agent-based modeling
+agent-based models	agent-based modeling
+agent	agents
+ai agents	ai agent
+ai-agent	ai agent
+ai labels	ai label
+ai-literacy	ai literacy
+ai risks	ai risk
+ai generated images	ai-generated images
+ai generated media	ai-generated media
+ai-enabled framework	aienabled framework
+al-qaeda	al qaeda
+alex-net	alexnet
+“alfabetización sanitaria”	alfabetización sanitaria
+algerian dialects	algerian dialect
+algorithm	algorithms
+annotations	annotation
+anomalies	anomaly
+anomaly detection (ad)	anomaly detection
+anti-gender movement	anti-gender movements
+anti-vaccination movement	anti-vaccination
+anti-vaccine activism	anti-vaccination
+antivaccination movement	anti-vaccination
+antivaccine	anti-vaccination
+anti‐vaccination movements	anti-vaccination
+anti vaccine	anti-vaccine
+anti-vaccine movements	anti-vaccine movement
+antivax	anti-vax
+anti-vaxxer	anti-vaxxers
+antivaxxers	anti-vaxxers
+antiretroviral therapy (art)	antiretroviral therapy
+anti-semitism	antisemitism
+anti-social behavior	antisocial behavior
+application programming interfaces	application programming interface
+application	applications
+approximation algorithm.	approximation algorithm
+approximation algorithms	approximation algorithm
+arabs	arab
+arabert embedding	arabert embeddings
+arabic datasets	arabic dataset
+arabic fake news detection (afnd)	arabic fake news detection
+arabic tweet	arabic tweets
+archive	archives
+ai	artificial intelligence
+artificial intelligence (ai)	artificial intelligence
+artificial intelligence—ai	artificial intelligence ai
+artificial intelligence generated content	artificial intelligence-generated content
+artificial neural network (ann)	artificial neural network
+artificial neural networks	artificial neural network
+artificial neural networks (ann)	artificial neural network
+artificial neural networks (anns)	artificial neural network
+artificial neural networks(anns)	artificial neural network
+asia-pacific	asia pacific
+asians	asian
+asylum seekers	asylum seeker
+attacks	attack
+attention mechanisms	attention mechanism
+attention models	attention model
+attention networks	attention network
+attention deficit hyperactivity disorder	attention-deficit/hyperactivity disorder
+attention deficit hyperactivity disorder (adhd)	attention-deficit/hyperactivity disorder
+attitude	attitudes
+attitudes towards science	attitudes toward science
+audience perspectives	audience perspective
+audience	audiences
+audits	audit
+authoritarian regime	authoritarian regimes
+autism spectrum disorder (asd)	autism spectrum disorder
+autism spectrum disorders	autism spectrum disorder
+auto encoder	autoencoder
+auto encoders	autoencoder
+auto-encoder	autoencoder
+auto-encoders	autoencoder
+autoencoder (ae)	autoencoder
+autoencoders	autoencoder
+auto encoder technique	autoencoder technique
+automated fact checking	automated fact-checking
+automatic fact checking	automatic fact-checking
+auto-regressive	autoregressive
+awareness tools	awareness tool
+backfire effects	backfire effect
+bag of words(bow)	bag of words
+bag-of-words	bag of words
+bangla bert	banglabert
+bangladesh.	bangladesh
+baselines	baseline
+bayesian network	bayesian networks
+bayesian neural network	bayesian neural networks
+behaviors	behavior
+behavioral intentions	behavioral intention
+behavioral interventions	behavioral intervention
+behavioral pattern	behavioral patterns
+behavioral responses	behavioral response
+behaviours	behaviour
+behavioural patterns	behavioural pattern
+beliefs	belief
+beliefs in misinformation	belief in misinformation
+benchmarks	benchmark
+benchmark dataset	benchmark datasets
+benford’s law	benford's law
+bert (bidirectional encoder representations from transformers)	bert
+bi-directional encoder representation from transformer	bert
+bidirectional encoder representation from transformers	bert
+bidirectional encoder representations from transformer	bert
+bidirectional encoder representations from transformer (bert)	bert
+bidirectional encoder representations from transformers	bert
+bidirectional encoder representations from transformers (bert)	bert
+bidirectional encoder representations from transformers (berts)	bert
+bert models	bert model
+bert based models	bert-based model
+bert-based models	bert-based model
+bibliometrics analysis	bibliometric analysis
+bibliometric	bibliometrics
+bi-directional gated recurrent units	bidirectional gated recurrent unit
+bidirectional gated recurrent unit (bigru)	bidirectional gated recurrent unit
+bi-directional gru	bidirectional gru
+bi-directional long short-term memory (bi-lstm)	bidirectional long short-term memory
+bi-directional long short-term memory (bilstm)	bidirectional long short-term memory
+bi-directional long–short term memory	bidirectional long short-term memory
+bi-directionallong short-term memory	bidirectional long short-term memory
+bidirectional long short-term memory (bi-lstm)	bidirectional long short-term memory
+bidirectional long short-term memory (bilstm)	bidirectional long short-term memory
+bidirectional long-short term memory	bidirectional long short-term memory
+bidirectional-long short term memory	bidirectional long short-term memory
+bidirectional long short-term memory networks	bidirectional long short-term memory network
+bi-directional lstm	bidirectional lstm
+bi-directional- lstm	bidirectional lstm
+bidirectional lstm (bi-lstm)	bidirectional lstm
+big-data	big data
+big-five personality traits	big five personality traits
+big techs	big tech
+bi-gcn	bigcn
+bi-gru	bigru
+bi_gru	bigru
+bi-lingual	bilingual
+bi-lstm	bilstm
+bilstm (bi-directional long short term memory)	bilstm
+bi-lstm model	bilstm model
+bio inspired algorithms	bio-inspired algorithm
+biometric	biometrics
+black-box models	black box model
+black box	black-box
+block chain	blockchain
+blockchain (bc)	blockchain
+blockchains	blockchain
+block chain technology	blockchain technology
+blogtrackers	blogtracker
+bodies	body
+“body image”	body image
+bot account	bot accounts
+bots accounts	bot accounts
+bot-detection	bot detection
+bots detection	bot detection
+bot nets	botnet
+botnets	botnet
+bot	bots
+boundary-work	boundary work
+brand communications	brand communication
+bulos	bulo
+business model	business models
+cambio climático.	cambio climático
+campaigns	campaign
+candidates	candidate
+cannabidiol (cbd)	cannabidiol
+capsule networks	capsule network
+capsule neural network (capsnet)	capsule neural network
+capsule neural networks	capsule neural network
+caregivers	caregiver
+cascading failures	cascading failure
+cat-boost	catboost
+celeb-df (v2)	celeb-df
+celebdf	celeb-df
+celebrity endorsements	celebrity endorsement
+celf++	celf
+centrality measure	centrality measures
+challenge	challenges
+chaotic dynamics	chaotic dynamic
+characters	character
+chatbots	chatbot
+chat gpt	chatgpt
+chat groups	chatgroup
+check worthiness	check-worthiness
+chrome extensions	chrome extension
+citation	citations
+citizen	citizens
+civil society organisations (csos)	civil society organisations
+claims detection	claim detection
+claim-span identification	claim span identification
+claim	claims
+classification algorithm	classification algorithms
+classification models	classification model
+classifiers	classifier
+click-baiting	click baiting
+click bait	clickbait
+click-bait	clickbait
+click-baits	clickbait
+clickbaits	clickbait
+climates	climate
+climate change counter movement (cccm)	climate change countermovement
+climate policies	climate policy
+clusters	cluster
+clustering algorithms	clustering algorithm
+cnn-bi-lstm	cnn-bilstm
+cnn: convolutional neural networks	cnn-convolutional neural network
+cnn+lstm	cnn-lstm
+cnns-lstm	cnn-lstm
+codesign	co-design
+coregulation	co-regulation
+code mixed	code-mixed
+cohen's kappa	cohen kappa
+collective irrationalities	collective irrationality
+college student	college students
+college-students	college students
+color revolutions	color revolution
+comment	comments
+communications	communication
+communication ecology	communication ecologies
+communication ethic	communication ethics
+communication network	communication networks
+communication strategies	communication strategy
+communication technologies	communication technology
+communication crisis	communications crisis
+communication policy	communications policy
+community of practice	communities of practice
+communities	community
+community notes (birdwatch)	community notes
+comparative analysis(fsqca)	comparative analysis
+comparative studies	comparative study
+competences	competence
+competitive influence maximization (cim)	competitive influence maximization
+complex network	complex networks
+complex system	complex systems
+compressed deepfake videos	compressed deepfake video
+computational method	computational methods
+computa-tional propaganda	computational propaganda
+computational propaganda (cp)	computational propaganda
+computational social sciences	computational social science
+computers	computer
+computer games	computer game
+computer-mediated communication	computer mediated communication
+computer vision(cv)	computer vision
+“comunicación política”	comunicación política
+concepts	concept
+conditional random fields (crf)	conditional random fields
+confirmationbias	confirmation bias
+conflicts	conflict
+conflict zones	conflict zone
+consensus mechanisms	consensus mechanism
+conservative	conservatives
+conspiracies	conspiracy
+conspiracies belief	conspiracy beliefs
+conspiracy belief	conspiracy beliefs
+conspiracy theory	conspiracy theories
+conspiracy theorists	conspiracy theorist
+conspiracy theory beliefs	conspiracy theory belief
+constitutional referendums	constitutional referendum
+“consumo mediático”	consumo mediático
+containment strategies	containment strategy
+contemporary legends	contemporary legend
+content traps	content trap
+content based recommendation	content-based recommendation
+contextual embedding	contextual embeddings
+contextual feature	contextual features
+contextualized embedding	contextualized embeddings
+―continual learning	continual learning
+contrastive learning (cl)	contrastive learning
+controversies	controversy
+conversational agent	conversational agents
+cnn	convolutional neural network
+cnn (convolutinal neural network)	convolutional neural network
+cnn (convolutional neural network)	convolutional neural network
+cnn(convolutional neural networks)	convolutional neural network
+cnns	convolutional neural network
+convolu-tional neural networks	convolutional neural network
+convolution neural network	convolutional neural network
+convolution neural networks	convolutional neural network
+convolutional neural network (cnn)	convolutional neural network
+convolutional neural networks	convolutional neural network
+convolutional neural networks (cnn)	convolutional neural network
+convolutional neural networks (cnns)	convolutional neural network
+convolutional neural networks(cnns)	convolutional neural network
+coordinated inauthentic behaviour	coordinated inauthentic behavior
+coordinated inauthentic behaviour (cib)	coordinated inauthentic behavior
+copymove	copy-move
+copy move forgery	copy-move forgery
+corrections	correction
+corrective actions	corrective action
+corrective effect	corrective effects
+corrective message	corrective messages
+correlations	correlation
+count-vectorizer	count vectorizer
+countvectorizer	count vectorizer
+counter-extremism	counter extremism
+counter narratives	counter-narratives
+counter-narrative	counter-narratives
+counter publics	counter-publics
+counterpublic	counter-publics
+counterpublics	counter-publics
+counter terrorism	counter-terrorism
+counterterrorism	counter-terrorism
+countermeasures	countermeasure
+counter speech	counterspeech
+covid vaccines	covid vaccine
+#covid-19	covid-19
+corona virus	covid-19
+corona virus disease 2019	covid-19
+coronavirus	covid-19
+coronavirus (covid-19)	covid-19
+coronavirus disease 2019	covid-19
+coronavirus.	covid-19
+cov id-19	covid-19
+covid - 19	covid-19
+covid 19	covid-19
+covid'19	covid-19
+covid-19 pandemic	covid-19
+covid-19.	covid-19
+covid19	covid-19
+covid|-19	covid-19
+covid‐19	covid-19
+covid–19	covid-19
+sars-cov-2	covid-19
+sars-cov2	covid-19
+“covid-19”	covid-19
+covid 19 misinformation	covid-19 misinformation
+covid- 19 misinformation	covid-19 misinformation
+covid-19 vaccine	covid-19 vaccination
+covid-19 vaccines	covid-19 vaccination
+covid‑19 vaccination	covid-19 vaccination
+covid- 19 variant	covid-19 variant
+credibility evaluations	credibility evaluation
+credibility indicator	credibility indicators
+credibility labels	credibility label
+credibility perceptions	credibility perceptions
+credibility_score	credibility score
+credibility signal	credibility signals
+crimes	crime
+crisis communications	crisis communication
+critical infrastructures	critical infrastructure
+critical race digital literacies	critical race digital literacy
+cross attention	cross-attention
+crossattention fusion	cross-attention fusion
+cross-cutting discussions	cross-cutting discussion
+cross domain fake news detection	cross-domain fake news detection
+cross media	cross-media
+crossmodal attention	cross-modal attention
+crossmodal consistency	cross-modal consistency
+cross modal interaction	cross-modal interaction
+cross-modal interaction,	cross-modal interaction
+cross‐national	cross-national
+cross platform	cross-platform
+cross-platform information diffusion	cross-platform diffusion
+cross validation	cross-validation
+crowd signals.	crowd signals
+crowd source	crowdsource
+crowd-sourced data	crowdsourced data
+crowd-sourced fact-checking	crowdsourced fact-checking
+crowd sourcing	crowdsourcing
+crowd-sourcing	crowdsourcing
+crowd- turfing	crowdturfing
+cryptocurrencies	cryptocurrency
+cues	cue
+culture war	culture wars
+cyber attacks	cyber attack
+cyber-attack	cyber attack
+cyber-attacks	cyber attack
+cyberattack	cyber attack
+cyberattacks	cyber attack
+cyber-influence	cyber influence
+cyber laws	cyber law
+cyber operation	cyber operations
+cyber-propaganda	cyber propaganda
+cyberpropaganda	cyber propaganda
+cyber-terrorism	cyber terrorism
+cyberterrorism	cyber terrorism
+cyber threat	cyber threats
+cyberthreat	cyber threats
+cyber-troops	cyber troops
+cyberwarfare	cyber warfare
+cyber armies	cyber-army
+cyber physical systems	cyber-physical systems
+cyber risk	cyber-risk
+cyber activism	cyberactivism
+cyber-activism	cyberactivism
+cyber crime	cybercrime
+cyber-crime	cybercrime
+cybercrimes	cybercrime
+cyber deception	cyberdeception
+cyber hate	cyberhate
+cyber-media	cybermedia
+cyber security	cybersecurity
+cyber security (cs)	cybersecurity
+cyber security,	cybersecurity
+cyber-security	cybersecurity
+cyber security education	cybersecurity education
+cyber war	cyberwar
+cyborgs	cyborg
+dalits	dalit
+dark web	darkweb
+data augmentations	data augmentation
+datamining	data mining
+data poisoning (dp)	data poisoning
+data pre-processing	data preprocessing
+data-science	data science
+data streams	data stream
+data visualizations	data visualization
+data-driven cyber security	data-driven cybersecurity
+databases	database
+“datafication”	datafication
+data set	dataset
+data sets	dataset
+dataset.	dataset
+datasets	dataset
+datasets evaluation	dataset evaluation
+debates	debate
+debunks	debunk
+decentralized application	decentralized applications
+decentralized networks	decentralized network
+decentralized social networks (dsns)	decentralized social networks
+deceptions	deception
+deceptive texts	deceptive text
+decision-making	decision making
+decision support systems	decision support system
+decision tree (dt)	decision tree
+decision trees	decision tree
+decision trees (dt)	decision tree
+decision making process	decision-making process
+decoders	decoder
+deep belief network (dbn)	deep belief network
+deep convolutional neural network (d-cnn)	deep convolutional neural network
+deep convolutional neural network (dcnn)	deep convolutional neural network
+deep convolutional neural networks	deep convolutional neural network
+deepfake face detection (dfd)	deep fake face detection
+deep learning (dl)	deep learning
+deep learning(dl)	deep learning
+deep-learning	deep learning
+deeplearning	deep learning
+dl	deep learning
+dl (deep learning)	deep learning
+deep learning models (dlms)	deep learning models
+deep neural network	deep neural networks
+deep neural network (dnn)	deep neural networks
+deep neural networks (dnn)	deep neural networks
+deep neural networks (dnns)	deep neural networks
+dnn	deep neural networks
+dnn (deep neural networks)	deep neural networks
+deep reinforcement learning (drl)	deep reinforcement learning
+deepfake audio	deepfake audios
+deep fake detection	deepfake detection
+deepfakes detection	deepfake detection
+deep fake generation	deepfake generation
+deep fake technologies	deepfake technology
+deepfake technologies	deepfake technology
+deep fake text detection	deepfake text detection
+deepfake video	deepfake videos
+deep fake	deepfakes
+deep fakes	deepfakes
+deep-fake	deepfakes
+deep-fakes (df)	deepfakes
+deepfake	deepfakes
+definitions	definition
+democratic elections	democratic election
+democratic societies	democratic society
+denials	denial
+dense net	densenet
+densenet 121	densenet121
+dense network	densenetwork
+de-platforming	deplatforming
+design.	design
+design principles	design principle
+design-based research	design-based research
+detection mechanisms	detection mechanism
+detection method	detection methods
+detection systems	detection system
+developing country	developing countries
+dialogues	dialogue
+differential privacy (dp)	differential privacy
+diffusion)	diffusion
+diffusion model	diffusion models
+diffusion network	diffusion networks
+diffusion of innovations	diffusion of innovation
+diffusion of innovations theory	diffusion of innovation theory
+digital activism	digital activism
+digital audience	digital audiences
+digital competences	digital competence
+digital ecosystems	digital ecosystem
+digital feminisms	digital feminism
+digital forensic	digital forensics
+digital health (ehealth)	digital health
+digital image	digital images
+digital inequalities	digital inequality
+digital interventions	digital intervention
+digital literacies	digital literacy
+digitalmedia	digital media
+digital media platform	digital media platforms
+“digital natives”	digital natives
+digital newspapers.	digital newspapers
+digital platforms regulation	digital platform regulation
+digital platform	digital platforms
+digital service act	digital services act
+digital services act (dsa)	digital services act
+dsa (digital services act)	digital services act
+digital societies	digital society
+digital spaces	digital space
+digital technology	digital technologies
+digital technology.	digital technologies
+digital twin (dt)	digital twins
+digital users	digital user
+directed networks	directed network
+disabilities	disability
+disasters	disaster
+disaster communications	disaster communication
+discourses	discourse
+discourse strategies	discourse strategy
+discrete cosine transform (dct)	discrete cosine transform
+discrete fourier transform (dft)	discrete fourier transform
+discursive struggles	discursive struggle
+discursos de odio	discurso de odio
+diseases	disease
+disease outbreaks	disease outbreak
+dis-information	disinformation
+disinformation.	disinformation
+disinformation campaign	disinformation campaigns
+disinformation de- tection	disinformation detection
+disinformation games	disinformation game
+disinformation network	disinformation networks
+disruptions	disruption
+distil-bert	distilbert
+distributed system	distributed systems
+dlt (distributed ledger technologies)	dlt
+doc2 vec	doc2vec
+doctors	doctor
+domain adaptation (da)	domain adaptation
+domain adversarial neural network (dann)	domain adversarial neural networks
+domain generalization (dg)	domain generalization
+dravidian language	dravidian languages
+drones	drone
+dual-bilstm	dual bilstm
+dual-process theory	dual process theory
+dynamics model	dynamic model
+dynamic network	dynamic networks
+dynamic systems	dynamic system
+egovernment	e-government
+eparticipation	e-participation
+early-warning systems	early warning systems
+earthquakes	earthquake
+echo chamber effects	echo chamber effect
+echo-chamber effects	echo chamber effect
+echo chamber	echo chambers
+echo-chamber	echo chambers
+ecosystems	ecosystem
+edge-computing	edge computing
+editorials	editorial
+educational games	educational game
+educational strategies	educational strategy
+educommunica-tion	educommunication
+efficient net	efficientnet
+efficient-net	efficientnet
+efficientnet b0	efficientnetb0
+ego networks	ego network
+ego-network	ego network
+e-health	ehealth
+e-health literacy	ehealth literacy
+elaboration likelihood model (elm)	elaboration likelihood model
+election campaign	election campaigns
+election	elections
+elections‌	elections
+electoral campaigns	electoral campaign
+“electoral campaigns”	electoral campaign
+electoral debates	electoral debate
+electoral management bodies (emb)	electoral management bodies
+electric vehicle	electric vehicles
+electronic word-of-mouth (ewom)	electronic word of mouth
+elmo embeddings	elmo embedding
+embedding	embeddings
+emergency situations	emergency situation
+emerging technologies	emerging technology
+emotions analysis	emotion analysis
+emotion	emotions
+encoders	encoder
+ensemble	ensemble learning
+ensembles	ensemble learning
+ensemble learning model (elm)	ensemble learning models
+ensemble machine learning (eml)	ensemble machine learning
+ensemble method	ensemble methods
+ensemble models	ensemble model
+ensemble technique	ensemble techniques
+epidemics	epidemic
+epidemic models	epidemic model
+epidemiological models	epidemiological model
+epidemi- ology	epidemiology
+erps	erp
+error level analysis(ela)	error level analysis
+error-level analysis	error level analysis
+ethic	ethics
+ethnic minorities	ethnic minority
+european (ec) law	european law
+evaluations	evaluation
+evasion attacks	evasion attack
+evidential deep learning (edl)	evidential deep learning
+evolutionary algorithms	evolutionary algorithm
+experiences	experience
+experiments	experiment
+expert	experts
+explainable ai (shap)	explainable ai
+explainable ai (xai)	explainable ai
+explainable ai(xai)	explainable ai
+explainable artificial intelligence	explainable ai
+explainable artificial intelligence (ai)	explainable ai
+explainable artificial intelligence (xai)	explainable ai
+xai	explainable ai
+explainable fact checking	explainable fact-checking
+explanations	explanation
+exploratory data analysis (eda)	exploratory data analysis
+extended parallel process model (eppm)	extended parallel process model
+external evidences	external evidence
+extreme gradient boosting (xgboost)	extreme gradient boosting
+extreme learning machine (elm)	extreme learning machine
+extreme-right	extreme right
+eye-tracking	eye tracking
+f-1 score	f1-score
+face book	facebook
+face-book	facebook
+facebook (fb)	facebook
+facebook (meta)	facebook
+faceforensics	faceforensics++
+face reader	facereader
+facial expressions	facial expression
+facts	fact
+fact-checking sites	fact checking sites
+fact checker	fact-checkers
+fact checkers	fact-checkers
+fact-checker	fact-checkers
+fact check	fact-checking
+fact checking	fact-checking
+fact-check	fact-checking
+fact-checks	fact-checking
+factchecking	fact-checking
+fact‐checking	fact-checking
+fact-checking agency	fact-checking agencies
+fact‐checking websites	fact-checking website
+factor	factors
+factual claims	factual claim
+faiss (facebook ai similarity search)	faiss
+fakes	fake
+fake accounts detection	fake account detection
+fake account	fake accounts
+fake cures	fake cure
+fake engagements	fake engagement
+fake-followers	fake followers
+fake image	fake images
+: fake news	fake news
+fake news (fn)	fake news
+fake news challenges	fake news challenge
+fake news concerns	fake news concern
+fake news data sets	fake news dataset
+fake news classification	fake news detection
+fake news detection (fnd)	fake news detection
+fakes news detection	fake news detection
+fake news detection (fnd) system	fake news detection systems
+fake news flag	fake news flags
+fake news impacts	fake news impact
+fake news interventions	fake news intervention
+fake news sharing behaviors	fake news sharing behavior
+fake news spreaders detection	fake news spreader detection
+fake news spreader	fake news spreaders
+fake posts	fake post
+fake profiles	fake profile
+fake profiles detection	fake profile detection
+fake reviews detection	fake review detection
+fake review	fake reviews
+fake tweet	fake tweets
+fake users	fake user
+fake video	fake videos
+fake ddit dataset	fakeddit dataset
+fallacy	fallacies
+false belief	false beliefs
+false memories	false memory
+falsehoods	falsehood
+families	family
+far-right	far right
+farright	far right
+far‐rights	far right
+far right extremism	far-right extremism
+farmers’ protest	farmers protest
+fast learning network (fln)	fast learning network
+fast checking	fast-checking
+fast text	fasttext
+fast-text	fasttext
+fears	fear
+fear appeal	fear appeals
+fear of missing out (fomo)	fear of missing out
+features analysis	feature analysis
+features extraction	feature extraction
+features identification	feature identification
+feature	features
+federated learning (fl)	federated learning
+feminisms	feminism
+few-shot	few shot
+field experiments	field experiment
+'filter bubble'	filter bubbles
+filter bubble	filter bubbles
+filter-bubbles	filter bubbles
+financial markets	financial market
+finegrained classification	fine-grained classification
+finetuning	fine-tuning
+finfluencers	finfluencer
+fingerprint (5)	fingerprint
+flat earth	flat-earth
+focal structures analysis	focal structure analysis
+focus groups discussion	focus group discussion
+focus group	focus groups
+foreign information manipulation and interference (fimi)	foreign information manipulation and interference
+formal methods	formal method
+frames	frame
+frameworks	framework
+frequency domain features	frequency domain feature
+frequency domain analysis	frequency-domain analysis
+fringe platform	fringe platforms
+fusion models	fusion model
+gain-more-followers campaign	gain more followers campaign
+gamebased learning	game-based learning
+game	games
+gan face detection	gan-face detection
+gated recurrent unit (gru)	gated recurrent unit
+gru	gated recurrent unit
+gru (gated recurrent unit)	gated recurrent unit
+gatekeepers	gatekeeper
+gen-z	gen z
+gender stereotypes.	gender stereotypes
+general elections	general election
+general-purpose graphics processor unit (gp-gpu)	general-purpose graphic-processor unit (gp-gpu)
+generations	generation
+gan	generative adversarial networks
+gan (generative adversarial nets)	generative adversarial networks
+gans	generative adversarial networks
+generative adversarial net-works	generative adversarial networks
+generative adversarial network	generative adversarial networks
+generative adversarial network (gan)	generative adversarial networks
+generative adversarial networks (gan)	generative adversarial networks
+generative adversarial networks (gans)	generative adversarial networks
+gen ai	generative ai
+genai	generative ai
+generative ai (genai)	generative ai
+generative artificial intelligence	generative ai
+generative artificial intelligence (ai)	generative ai
+generative artificial intelligence (gai)	generative ai
+generative artificial intelligence (genai)	generative ai
+generative-ai	generative ai
+generative model	generative models
+generative pre-trained transformer (gpt)	generative pre-trained transformer
+generative pre-trained transformers (gpt)	generative pre-trained transformer
+generators	generator
+genetic algorithms	genetic algorithm
+genetic algorithms (gas)	genetic algorithm
+genetically modified organism	genetically modified organisms
+geo-location	geolocation
+global semantics	global semantic
+glove embeddings	glove embedding
+government policies	government policy
+government regulations	government regulation
+gpt-2 (generative pre-trained transformer 2)	gpt-2
+gpt4	gpt-4
+grad-cam	gradcam
+graph.	graph
+graphs	graph
+graph algorithm	graph algorithms
+graph attention networks	graph attention network
+graph-attention network	graph attention network
+graph auto-encoder	graph autoencoder
+graph autoencoder.	graph autoencoder
+graph autoencoders	graph autoencoder
+graph convolution network (gcn)	graph convolution network
+graph convolution networks	graph convolution network
+gcn	graph convolutional networks
+gcns	graph convolutional networks
+graph convolutional network	graph convolutional networks
+graph convolutional network (gcn)	graph convolutional networks
+graph convolutional networks (gcn)	graph convolutional networks
+graph convolutional networks (gcns)	graph convolutional networks
+graph convolutional neural network	graph convolutional neural networks
+graph cuts	graph cut
+graph databases	graph database
+graph embeddings	graph embedding
+gnn	graph neural networks
+gnns	graph neural networks
+graph neural network	graph neural networks
+graph neural network (gnn)	graph neural networks
+graph neural network(gnn)	graph neural networks
+graph neural network.	graph neural networks
+graph neural networks (gnn)	graph neural networks
+graph neural networks (gnns)	graph neural networks
+graph structure learning (gsl)	graph structure learning
+graphical models	graphical model
+graphical neural network(gnn)	graphical neural network
+grasshopper optimization algorithm (goa)	grasshopper optimization algorithm
+gratifications	gratification
+grid search cv	gridsearchcv
+growth models	growth model
+habit	habits
+harassment.	harassment
+harm	harms
+hash functions	hash function
+hashing-vectorizer	hashing vectorizer
+hash tag spam	hashtag spam
+hashtag	hashtags
+hate crimes	hate crime
+hate speech.	hate speech
+hate-speech	hate speech
+hatespeech	hate speech
+hate-speech detection	hate speech detection
+headline	headlines
+health behaviors	health behavior
+health belief model (hbm)	health belief model
+health communications	health communication
+“health communication”	health communication
+health disparity	health disparities
+health emergencies	health emergency
+health (mis)information	health information
+health-information	health information
+“health information”	health information
+“health literacy”	health literacy
+“health misinformation”	health misinformation
+health professional	health professionals
+health care	healthcare
+healthcare professional	healthcare professionals
+hedges	hedge
+heterogeneous graphs	heterogeneous graph
+heterogeneous graph attention networks	heterogeneous graph attention network
+heterogeneous graph networks	heterogeneous graph network
+heterogeneous graph neural network	heterogeneous graph neural networks
+heterogeneous graph neural networks (hgnns)	heterogeneous graph neural networks
+heterogeneous information network	heterogeneous information networks
+heterogeneous networks	heterogeneous network
+heuristic algorithms	heuristic algorithm
+heuristic systematic model	heuristic-systematic model
+heuristics-systematic model	heuristic-systematic model
+heuristic	heuristics
+hidden markov models	hidden markov model
+hierarchical attention network (han)	hierarchical attention network
+hierarchical attention networks	hierarchical attention network
+high-order relations	high-order relation
+hindi–english	hindi-english
+hoaxes	hoax
+hpv vaccines	hpv vaccine
+human factor	human factors
+human–ai interaction	human-ai interaction
+human–computer communities	human-computer communities
+human computer interaction	human-computer interaction
+human computer interaction (hci)	human-computer interaction
+human-computer interaction (hci)	human-computer interaction
+human-computer interactions	human-computer interaction
+human–computer interaction	human-computer interaction
+human- in-the-loop (hitl)	human-in-the-loop
+human-in-the-loop (hitl)	human-in-the-loop
+human-bot interaction	humans-bots interactions
+hybrid algorithms	hybrid algorithm
+hybrid classifiers	hybrid classifier
+hybrid frameworks	hybrid framework
+hybrid media systems	hybrid media system
+hybrid methods	hybrid method
+hybrid models	hybrid model
+hybrid neural networks	hybrid neural network
+hybrid op-timization	hybrid optimization
+hybrid threat	hybrid threats
+hybrid wars	hybrid war
+hybrid war-fare	hybrid warfare
+hypergraph neural networks	hypergraph neural network
+hyper parameters	hyperparameter
+hyperparameters	hyperparameter
+hyper-parameter optimization	hyperparameter optimization
+hyper-parameter tuning	hyperparameter tuning
+hyperparameters tuning	hyperparameter tuning
+hyper-partisan media	hyperpartisan media
+ibe-ro-america	ibero-america
+iberoamerica	ibero-america
+icts	ict
+idea	ideas
+ideologies	ideology
+images	image
+image captions	image caption
+image feature	image features
+image forensic	image forensics
+image-forensics	image forensics
+image repair	image-repair
+image–text matching	image-text matching
+image–text similarity	image-text similarity
+imaginaries	imaginary
+imagined audience	imagined audiences
+immigrant	immigrants
+impacts	impact
+implicit stereotypes	implicit stereotype
+inception v3	inceptionv3
+independent cascade (ic)	independent cascade
+indian languages	indian language
+indicators	indicator
+inequalities	inequality
+infectious disease	infectious diseases
+influences	influence
+influence blocking maximization (ibm)	influence blocking maximization
+influence campaign	influence campaigns
+influence of presumed media influence (ipmi)	influence of presumed media influence
+influence operations	influence operation
+influencer	influencers
+“influencers”	influencers
+influencing factor	influencing factors
+influential node	influential nodes
+"infodemic"	infodemic
+info-demic	infodemic
+infodemics	infodemic
+“infodemic”	infodemic
+information and communication technology	information and communication technologies
+information and communication technology (ict)	information and communication technologies
+information behaviors	information behavior
+information campaign	information campaigns
+information cascade	information cascades
+information dissemination	information diffusion
+information dissemination (decs)	information diffusion
+information propagation	information diffusion
+information spread	information diffusion
+information spreading	information diffusion
+information disorders	information disorder
+information ecosystems	information ecosystem
+information environments	information environment
+information epidemics	information epidemic
+information ex-traction	information extraction
+information flows	information flow
+information infrastructure	information infrastructures
+information literacy competencies	information literacy competency
+information-manipulation	information manipulation
+information needs	information need
+information operations	information operation
+“information overload”	information overload
+information retrieval (ir)	information retrieval
+information-seeking	information seeking
+information-seeking behavior	information seeking behavior
+(mis)information sharing	information sharing
+information-sharing	information sharing
+information & society	information society
+information source	information sources
+information spaces	information space
+information system	information systems
+information technologies	information technology
+information war	information warfare
+informational influences	informational influence
+infrastructure networks	infrastructure network
+injunctive norms	injunctive norm
+innovations	innovation
+instagram”	instagram
+“instagram”	instagram
+instant messaging (1)	instant messaging
+instant messengers	instant messenger
+institution	institutions
+intelligent agents	intelligent agent
+intelligent system	intelligent systems
+intelligent tutoring system (its)	intelligent tutoring system
+interactions	interaction
+interfaces	interface
+intermedia agenda setting	intermedia agenda-setting
+intermediaries	intermediary
+internet meme	internet memes
+internet of things (iot)	internet of things
+internet-of-things (iot)	internet of things
+internet platform	internet platforms
+internet shutdowns	internet shutdown
+internet users	internet user
+interpretations	interpretation
+interventions	intervention
+intervention mechanisms	intervention mechanism
+intervention strategies	intervention strategy
+interviews	interview
+intrusion detection systems (idss)	intrusion detection systems (ids)
+inverse reinforcement learning (irl)	inverse reinforcement learning
+isis-khorasan	isiskhorasan
+"islamic state"	islamic state
+isis	islamic state
+islamic state (is)	islamic state
+islamic state (isis)	islamic state
+islamic state of iraq and syria (isis)	islamic state of iraq and syria
+jamas	jama
+journalism (profession)	journalism
+journalism practices	journalism practice
+journalistic cultures	journalistic culture
+journalistic paradigms	journalistic paradigm
+journalistic practice	journalistic practices
+journalist	journalists
+judgment and decision-making	judgment and decision making
+jupyter notebooks	jupyter notebook
+k means clustering	k-means clustering
+k-nearest neighbor	k-nearest neighbors
+k-nearest neighbor (knn)	k-nearest neighbors
+k nearest neighbour	k-nearest neighbour
+k-nearest neighbours (knn)	k-nearest neighbour
+knearest neighbour	k-nearest neighbour
+keywords extraction	keyword extraction
+keyword	keywords
+k-nn	knn
+knowledge graph (kg)	knowledge graph
+knowledge graphs	knowledge graph
+knowledge graph embeddings	knowledge graph embedding
+knowledge graphs embeddings	knowledge graph embedding
+knowledge-sharing	knowledge sharing
+label	labels
+language model	language models
+large-scale network	large scale networks
+large-scale networks	large scale networks
+large vision language models	large vision-language models
+large vision-language model (lvlm)	large vision-language models
+large vision-language models (lvlms)	large vision-language models
+late fusion	late-fusion
+latent dirichlet allocation (lda)	latent dirichlet allocation
+latent dirichlet allocation	latent dirichlet allocation
+lda (latent dirichlet allocation)	latent dirichlet allocation
+latent profile analysis (lat)	latent profile analysis
+latin-america	latin america
+latinos	latino
+leaders	leader
+learning companion systems (lcs)	learning companion systems
+learning to rank	learning-to-rank
+lexical feature	lexical features
+lgbt+	lgbt
+lgbtq	lgbtq+
+librarian	librarians
+“librarians”	librarians
+library	libraries
+library and information professionals	library and information professional
+lie	lies
+lightweight neural networks	lightweight neural network
+linguistic feature	linguistic features
+linguistic	linguistics
+literacies	literacy
+litera-ture	literature
+llama 3	llama3
+large language model	llm
+large language model (llm)	llm
+large language models	llm
+large language models (llm)	llm
+large language models (llms)	llm
+large-language model	llm
+llms	llm
+llm agents	llm agent
+local communities	local community
+location based social networks	location-based social network
+location-based social networks	location-based social network
+logical fallacy	logical fallacies
+logistic regression (lr)	logistic regression
+logisticregression (lr)	logistic regression
+logistics regression	logistic regression
+long short term memory (lstm) algorithm	long short-term memory algorithm
+long texts	long text
+long short term memory network	long-short-term memory network
+long short-term memory network	long-short-term memory network
+longitudinal studies	longitudinal study
+low- and middle-income countries	low-and middle-income countries
+low resource	low-resource
+low resource language	low-resource languages
+low-resource language	low-resource languages
+low-resourced languages	low-resourced language
+long short term memory	lstm
+long short term memory (lstm)	lstm
+long short term memory(lstm)	lstm
+long short-term memory	lstm
+long short-term memory (lstm)	lstm
+long-short term memory	lstm
+long-short term memory (lstm)	lstm
+lstm (long short term memory)	lstm
+lstm (long short-term memories)	lstm
+lstm (long short-term memory)	lstm
+lstm(long short-term memory)	lstm
+lstm.	lstm
+lstms	lstm
+lstm network	lstm networks
+learning (artificial intelligence)	machine learning
+learning algorithms	machine learning
+learning systems	machine learning
+ma-chine learning	machine learning
+machine learning (ml)	machine learning
+machine learning(ml)	machine learning
+machine learning,	machine learning
+machine learning.	machine learning
+machine-learning	machine learning
+machinelearning	machine learning
+machine–learning	machine learning
+ml	machine learning
+—machine learning	machine learning
+machine learning algorithms	machine learning algorithm
+machine learning classifier	machine learning classifiers
+machine-learning classifier	machine learning classifiers
+machine learning model	machine learning models
+machine-learning models	machine learning models
+machine learning technique	machine learning techniques
+machine generated text detection	machine-generated text detection
+#mahsaamini	mahsa amini
+malicious activities	malicious activity
+malicious behaviors	malicious behavior
+malicious tweets	malicious tweet
+malicious user	malicious users
+mal-information	malinformation
+manipulations	manipulation
+marine predators algorithm (mpa)	marine predator algorithm
+markov chain	markov chains
+markov random fields	markov random field
+martingales	martingale
+masculinities	masculinity
+mass-media	mass media
+m-bert	mbert
+(social) media	media
+media.	media
+media and information literacy (mil)	media and information literacy
+media arts	media art
+media audiences	media audience
+“media consumption”	media consumption
+media ecosystem	media ecosystems
+media effect	media effects
+media events	media event
+media forensics	media forensic
+media frames	media frame
+medialinguistics	media linguistics
+media literacy interventions	media literacy intervention
+media manipulation.	media manipulation
+media organizations	media organization
+media outlet	media outlets
+media platforms	media platform
+media reports	media report
+media systems	media system
+media wars	media war
+medical student	medical students
+medical treatments	medical treatment
+mel-spectrogram	melspectrogram
+meme	memes
+mental models	mental model
+mental well-being	mental wellbeing
+merkle trees	merkle tree
+meso news-space	meso-news space
+meso-news spaces	meso-news space
+messenger	messengers
+meta learning	meta-learning
+metalearning	meta-learning
+meta-cognition	metacognition
+meta-data	metadata
+meta-data analysis	metadata analysis
+meta-heuristic	metaheuristic
+meta-heuristics	metaheuristic
+metaheuristics	metaheuristic
+metaheuristic algorithm	metaheuristic algorithms
+meta-heuristic optimization	metaheuristic optimization
+metaheuristics optimization	metaheuristic optimization
+meta-journalistic discourse	metajournalistic discourse
+method	methods
+micro-blog	microblog
+microblogs	microblog
+micro-blogging	microblogging
+micro-targeting	microtargeting
+migrant networks	migrant network
+(im)migrants	migrants
+migrations	migration
+millennial	millennials
+mis- and disinformation	mis and disinformation
+mis- /disinformation	mis/disinformation
+misinformation and disinformation	mis/disinformation
+misconceptions	misconception
+mis-infodemic	misinfodemic
+misinfodemics	misinfodemic
+(dis)misinformation	misinformation
+mis-information	misinformation
+“misinformation”	misinformation
+misinformation belief	misinformation beliefs
+misinformation campaign	misinformation campaigns
+misinformation concerns	misinformation concern
+misinformation containment (mc)	misinformation containment
+misinformation detection (mid)	misinformation detection
+misinformation propagation	misinformation diffusion
+misinformation spread	misinformation diffusion
+misinformation spreading	misinformation diffusion
+misinformation interventions	misinformation intervention
+misinformation labels	misinformation label
+misinformation perception	misinformation perceptions
+misinformation risks	misinformation risk
+misinformation spreaders	misinformation spreader
+misinformation disinformation	misinformation/disinformation
+misperception	misperceptions
+mitigation strategies	mitigation strategy
+mixed-methods	mixed methods
+mixed-methods study	mixed-method study
+mixed-methods research	mixedmethods research
+mixture of experts (moe)	mixture of experts
+mixture-of-expert	mixture of experts
+mixture-of-experts	mixture of experts
+mlp (multilayer perceptron) classifier	mlp classifier
+mobile applications	mobile application
+mobile phones	mobile phone
+mobile social network	mobile social networks
+mobile social networks (msns)	mobile social networks
+mobile-net	mobilenet
+mobilenet-lstm	mobilenet lstm
+modalities	modality
+models	model
+moderated mediation	moderated-mediation
+monkeypox (mpox)	monkeypox
+moocs	mooc
+moral foundations theory	moral foundation theory
+moral judgments	moral judgment
+moral panics	moral panic
+motivations	motivation
+movement control order (mco)	movement control order
+mudanças climáticas	mudança climática
+multi agent simulation	multi-agent simulation
+multiagent simulation	multi-agent simulation
+multi-agent system	multi-agent systems
+multiagent systems	multi-agent systems
+multi-armed bandits	multi-armed bandit
+multichannel cnn	multi-channel cnn
+multiclass	multi-class
+multiclass classification	multi-class classification
+multi-criteria decision-making	multi-criteria decision making
+multi domain	multi-domain
+multidomain	multi-domain
+multi-head attention (mha)	multi-head attention
+multilabel classification	multi-label classification
+multi layer perceptron	multi-layer perceptron
+multi-layer perceptron (mlp)	multi-layer perceptron
+multilayer perceptron	multi-layer perceptron
+multimodel	multi-model
+multi objective optimization	multi-objective optimization
+multiobjective optimization	multi-objective optimization
+multi-task learning (mtl)	multi-task learning
+multitask learning	multi-task learning
+multitask learning (mtl)	multi-task learning
+multiview	multi-view
+multi-language	multilanguage
+multi-layer networks	multilayer networks
+multilayer network	multilayer networks
+multi-lingual	multilingual
+multi lingual bert	multilingual bert
+multilingual bert (mbert)	multilingual bert
+multi-lingual dataset	multilingual dataset
+multilingual fact checking	multilingual fact-checking
+multi-media	multimedia
+multi-modal	multimodal
+multi-modal alignment	multimodal alignment
+multi-modal analysis	multimodal analysis
+multi-modal bilinear pooling	multimodal bilinear pooling
+multi-modal communication	multimodal communication
+multi-modal content analysis	multimodal content analysis
+multi-modal data	multimodal data
+multi-modal datasets	multimodal dataset
+multimodal datasets	multimodal dataset
+multi-modal deep learning	multimodal deep learning
+multi-modal detection	multimodal detection
+multi-modal fact-checking	multimodal fact-checking
+multi-modal fake news	multimodal fake news
+multi-modal fake news detection	multimodal fake news detection
+multimodal fake news detection (mv-mfnd)	multimodal fake news detection
+multimodal features	multimodal feature
+multi-modal feature fusion	multimodal feature fusion
+multi-modal features fusion	multimodal feature fusion
+multi-modal fusion	multimodal fusion
+multimod al fusion	multimodal fusion
+multi modal information	multimodal information
+multi-modal information	multimodal information
+multimodal large language models	multimodal large language model
+multi-modal learning	multimodal learning
+multi-modal model	multimodal model
+multi-modal representation	multimodal representation
+multimodal sentiment analysis (msa)	multimodal sentiment analysis
+multi-modality	multimodality
+multiplex network	multiplex networks
+museum	museums
+muslims	muslim
+myth	myths
+n-grams	n-gram
+naive bayes (nb)	naive bayes
+naive bayes(nb)	naive bayes
+naïve bayes	naive bayes
+naïve bayes (nb)	naive bayes
+naïve-bayes	naive bayes
+named entity recognition (ner)	named entity recognition
+named-entity recognition	named entity recognition
+narrative	narratives
+natural disaster	natural disasters
+computational linguistic	natural language processing
+computational linguistics	natural language processing
+language processing	natural language processing
+natural language pro-cessing	natural language processing
+natural language processing (nlp)	natural language processing
+natural language processing(nlp)	natural language processing
+natural language processing.	natural language processing
+natural language-processing	natural language processing
+natural languages	natural language processing
+natural-language-processing	natural language processing
+nlp	natural language processing
+nlp (natural language processing)	natural language processing
+nlp (natural language programming)	natural language processing
+natural language tool kit (nlkt)	natural language toolkit
+natural language toolkit (nltk)	natural language toolkit
+naï ve bayes classifier	naïve bayes classifier
+naïve bayes classifiers	naïve bayes classifier
+nb - naive bayes	nb: naive bayes
+negative emotion	negative emotions
+negative experiences	negative experience
+neo-liberalism	neoliberalism
+netizens	netizen
+netizens‌	netizen
+network agenda-setting	network agenda setting
+networks analysis	network analysis
+network communications	network communication
+network embeddings	network embedding
+network epidemic	network epidemics
+network societies	network society
+network structure	network structures
+network	networks
+neural architecture search (nas)	neural architecture search
+neural network	neural networks
+neural network(nn)	neural networks
+neural- network	neural networks
+neurosymbolic ai	neuro-symbolic ai
+neurophysiological measurements	neurophysiological measurement
+new media literacies	new media literacy
+new media literacy (nml)	new media literacy
+news contents	news content
+news head-lines	news headlines
+news propagation network	news propagation networks
+news recommendations	news recommendation
+news source	news sources
+news stories	news story
+news-find-me	news-finds-me
+newsgame	newsgames
+newspaper	newspapers
+nfts	nft
+nigerian elections	nigerian election
+non fungible tokens	non-fungible tokens
+non-fungible token	non-fungible tokens
+non-fungible token (nft)	non-fungible tokens
+non-fungible tokens (nfts)	non-fungible tokens
+nonfungible token (nft)	non-fungible tokens
+non-state ac-tors	non-state actors
+non-submodularity	nonsubmodularity
+nudges	nudge
+numerical simulations	numerical simulation
+observational studies	observational study
+obsessive compulsive disorder	obsessive-compulsive disorder
+older adult	older adults
+one-class learning (ocl)	one-class learning
+online communications	online communication
+online community	online communities
+online debates	online debate
+online discussions	online discussion
+online environments	online environment
+online experiments	online experiment
+online games	online game
+online hate speech (ohs)	online hate speech
+online health communities	online health community
+online journa-lism	online journalism
+online network sites	online network site
+online newspapers	online newspaper
+on-line platforms	online platforms
+online platform	online platforms
+online political communications	online political communication
+online resources	online resource
+online rumors	online rumor
+online social network security	online social networks security
+online surveys	online survey
+online videos	online video
+ontologies	ontology
+open source intelligence (osint)	open source intelligence
+open-source intelligence	open source intelligence
+open-source intelligence (osint)	open source intelligence
+osint	open source intelligence
+open source	open-source
+open-source investigations	open-source investigation
+opinions	opinion
+opinion leaders	opinion leader
+opinion mining (om)	opinion mining
+opportunity	opportunities
+optimisation (scso)	optimisation
+optimization algorithm	optimization algorithms
+pandemics	pandemic
+panel surveys	panel survey
+parameter estimations	parameter estimation
+parameters estimation	parameter estimation
+parental controls	parental control
+parent	parents
+“participatory journalism”	participatory journalism
+particle swarm optimization (pso)	particle swarm optimization
+partisan	partisans
+partisanships	partisanship
+passive-aggressive	passive aggressive
+passive aggressive classifier (pac)	passive aggressive classifier
+passive-aggressive classifier	passive aggressive classifier
+peer to peer	peer-to-peer
+people of color (bipoc)	people of color
+perceived risks	perceived risk
+personas	persona
+personality trait	personality traits
+perspectives	perspective
+persuasion strategies	persuasion strategy
+persuasion technique	persuasion techniques
+persuasion theories	persuasion theory
+persuasive technologies	persuasive technology
+“peru”	peru
+philippine election	philippine elections
+physiotherapy (mesh)	physiotherapy
+pipelines	pipeline
+platform values	platform value
+“platformization”	platformization
+platform	platforms
+podcast	podcasts
+policies	policy
+policy-making	policy making
+policymaking	policy making
+policy recommendations	policy recommendation
+policy sciences	policy science
+political agendas	political agenda
+political belief	political beliefs
+political campaigns	political campaign
+political changes	political change
+political communications	political communication
+“political communication”	political communication
+political identities	political identity
+political ideologies	political ideology
+political micro-targeting	political microtargeting
+political myths	political myth
+political narrative	political narratives
+political party	political parties
+political polarization.	political polarization
+political social media influencers	political social media influencer
+politician	politicians
+(lie in) politics	politics
+pontryagin’s maximum principle	pontryagin's maximum principle
+pop culture	pop-culture
+porter stemmer	porterstemmer
+positive-unlabeled learning	positive unlabeled learning
+posts	post
+post-quantum cryptography	post quantum cryptography
+postfeminism	post-feminism
+post truth	post-truth
+«post-truth»	post-truth
+post-truth era.	post-truth era
+post-modernism	postmodernism
+pre-exposure prophylaxis (prep)	pre-exposure prophylaxis
+preprints	pre-print
+pre-trained language model	pre-trained language models
+pre-trained language models (plms)	pre-trained language models
+pretrained language models	pre-trained language models
+pre-trained models	pre-trained model
+pre_trained models	pre-trained model
+pretrained model	pre-trained model
+pretrained models	pre-trained model
+pretraining	pre-training
+pre-training models	pre-training model
+predictive models	predictive model
+pre-processing	preprocessing
+presidential campaigns	presidential campaign
+presidential elections	presidential election
+principal component analysis (pca)	principal component analysis
+prior belief	prior beliefs
+privacy concern	privacy concerns
+privacy preservation	privacy-preservation
+probabilistic linguistic term sets	probabilistic linguistic term set
+professional profiles	professional profile
+profiles	profile
+prompt-tuning	prompt tuning
+propa-ganda	propaganda
+propaganda campaigns	propaganda campaign
+propagation graphs	propagation graph
+propagation networks	propagation network
+propagation trees	propagation tree
+pro-social behavior	prosocial behavior
+protests	protest
+pseudo-science	pseudoscience
+psycho-linguistic features	psycholinguistic features
+psycho-linguistic	psycholinguistics
+psyop	psyops
+public goods	public good
+public health campaign	public health campaigns
+public health emergencies	public health emergency
+public health policies	public health policy
+public intellectuals	public intellectual
+public interests	public interest
+public opinions	public opinion
+public perceptions	public perception
+public policies	public policy
+public service media (psm)	public service media
+public spheres	public sphere
+public values	public value
+public	publics
+purchase intentions	purchase intention
+qr code (4)	qr code
+qualitative comparative analysis (qca)	qualitative comparative analysis
+radical-right	radical right
+random forest (rf)	random forest
+random forests	random forest
+randomforest	random forest
+rf (random forest)	random forest
+random forest (rf) classifier	random forest classifier
+random walks (rw)	random walk
+randomized algorithm	randomized algorithms
+reactions	reaction
+real time	real-time
+real time detection	real-time detection
+real-time misinformation detection	realtime misinformation detection
+rebuttals	rebuttal
+recommendations	recommendation
+recommendation algorithm	recommendation algorithms
+recommendation systems	recommendation system
+recommender algorithm	recommender algorithms
+recommender system	recommender systems
+recurrent neural network (rnn)	recurrent neural network
+recurrent neural networks	recurrent neural network
+recurrent neural networks (rnn)	recurrent neural network
+recurrent neural networks (rnns)	recurrent neural network
+rnn	recurrent neural network
+rnn (recurrent neural network)	recurrent neural network
+“redes sociales”	redes sociales
+referendums	referendum
+refugee	refugees
+refutations	refutation
+regulations	regulation
+regulatory bodies	regulatory body
+regulatory framework	regulatory frameworks
+reinforcement learning (rl)	reinforcement learning
+relation extraction (re)	relation extraction
+relationships	relationship
+replies	reply
+reporting systems	reporting system
+representations	representation
+reputation systems	reputation system
+re-ranking	reranking
+research methodologies	research methodology
+research method	research methods
+research trend	research trends
+residual networks	residual network
+res-net	resnet
+resnet-50	resnet50
+restrictive actions	restrictive action
+retractions	retraction
+retrieval augmented generation	retrieval-augmented generation
+retrieval augmented generation (rag)	retrieval-augmented generation
+retrieval-augmented generation (rag)	retrieval-augmented generation
+re-tweet	retweet
+retweets	retweet
+revolts	revolt
+rewards and punishments	reward and punishment
+rhetorics	rhetoric
+right wing	right-wing
+risks	risk
+risk communications	risk communication
+risk perceptions	risk perception
+rituals	ritual
+rt (russia today)	rt
+rumor detection (rd)	rumor detection
+rumors detection	rumor detection
+rumour detection	rumor detection
+rumoridentification	rumor identification
+rumors propagation	rumor propagation
+rumor	rumors
+rumour	rumors
+rumours	rumors
+rural communities	rural community
+russian federation	russia
+russia–ukraine	russia-ukraine
+russian troll	russian trolls
+sor model	s-o-r model
+scam	scams
+scene graphs	scene graph
+scholarly communications	scholarly communication
+schools	school
+science and technology studies (sts)	science and technology studies
+scientific journals	scientific journal
+scientific outputs	scientific output
+scientific publications	scientific publication
+sci-kit learn (sklearn)	scikit-learn
+screenshots	screenshot
+search engines	search engine
+secondary schools	secondary school
+(in)security	security
+security authorities	security authority
+self attention	self-attention
+self attention mechanism	self-attention mechanism
+self-perceived media literacy	self-perceived media literacy
+selfregulation	self-regulation
+self-sovereign identity (ssi)	self-sovereign identity
+semantic embedding	semantic embeddings
+semantic feature	semantic features
+semantic graphs	semantic graph
+semantic networks	semantic network
+seman- tics	semantics
+semantic	semantics
+semi supervised learning	semi-supervised learning
+semisupervised learning	semi-supervised learning
+semiotic	semiotics
+sense-making	sensemaking
+sensing-as-a-service (s2aas)	sensing-as-a-service
+sensing-as-a-service (s<sup>2</sup>aas)	sensing-as-a-service
+sentence embedding	sentence embeddings
+sentence transformer	sentence transformers
+sentiments	sentiment
+sentiment analysis (nlp)	sentiment analysis
+sentiment analysis (sa)	sentiment analysis
+sentiment-analysis	sentiment analysis
+sentiments analysis	sentiment analysis
+sentiment features	sentiment feature
+serious game	serious games
+sexually transmitted diseases	sexually transmitted disease
+sharing intentions	sharing intention
+short videos	short video
+short-video	short video
+short-form video	short-form videos
+short video platform	short-video platforms
+short video platforms	short-video platforms
+short videos platforms	short-video platforms
+siamese networks	siamese network
+side-effects	side effect
+signed networks	signed network
+signed social networks	signed social network
+simulations	simulation
+singular value decomposition (svd)	singular value decomposition
+s-iot	siot
+situational theory of problem solving (stops)	situational theory of problem solving
+situational theory of problem‐solving	situational theory of problem solving
+skill	skills
+smart city	smart cities
+smart contract	smart contracts
+smart-contract	smart contracts
+smart grids	smart grid
+smartphone	smartphones
+social amplification of risk framework (sarf)	social amplification of risk framework
+socialbot detection	social bot detection
+social bot	social bots
+socialbot	social bots
+social communications	social communication
+social connection	social connections
+social considerations	social consideration
+social context-based	social context based
+social corrections	social correction
+social cyber security	social cybersecurity
+social cyber-security	social cybersecurity
+social engagements	social engagement
+social-engineering	social engineering
+social graphs	social graph
+social inequalities	social inequality
+social influences	social influence
+social interactions	social interaction
+online social media	social media
+online social network	social media
+online social network (osn)	social media
+online social network(osn)	social media
+online social networks	social media
+online social networks (osn)	social media
+online social networks (osns)	social media
+online social networks(osn)	social media
+onlinesocial media	social media
+osn	social media
+osn (online source networks)	social media
+osns	social media
+sns	social media
+sns (social networking service)	social media
+social media (in general)	social media
+social media (sm)	social media
+social media (sm) platforms	social media
+social media network	social media
+social media network (smn)	social media
+social media networks	social media
+social media platform	social media
+social media platform (smp)	social media
+social media platforms	social media
+social media platforms (smns)	social media
+social media platforms (smps)	social media
+social media platforms.	social media
+social media.	social media
+social medias	social media
+social media‌	social media
+social network	social media
+social network services	social media
+social networking	social media
+social networking (online)	social media
+social networking service	social media
+social networking service (sns)	social media
+social networking services	social media
+social networking site	social media
+social networking sites	social media
+social networking sites (sns)	social media
+social networking sites (snss)	social media
+social networks	social media
+social networks.	social media
+social-media	social media
+socialmedia	social media
+“social media”	social media
+social media accuracy.	social media accuracy
+social media affordances	social media affordance
+social media analysis	social media analytics
+social media analytic	social media analytics
+social-media analysis	social media analytics
+social-media analytics	social media analytics
+social media bots detection	social media bot detection
+social media bot	social media bots
+social media campaigns	social media campaign
+social media challenges	social media challenge
+social media datasets	social media dataset
+social media dis-information	social media disinformation
+social media echo-chamber	social media echo chamber
+social media influencer	social media influencers
+social media influencer (smi)	social media influencers
+social media intermediaries	social media intermediary
+social media posts	social media post
+social media strategies	social media strategy
+social movement	social movements
+sna (social network analysis)	social network analysis
+social network analysis (sna)	social network analysis
+social networks analysis	social network analysis
+social networks analytics	social network analytics
+social networks security	social network security
+social network sites	social network site
+social norm	social norms
+social platform	social platforms
+social protests	social protest
+social reaction	social reactions
+social relations	social relation
+social science	social sciences
+social services	social service
+social truth queries	social truth query
+social media narratives	social-media narratives
+socioscientific issues	socio-scientific issues
+sociotechnical perspectives	socio-technical perspective
+socio- technical systems	socio-technical systems
+socio-demographic	sociodemographic
+socio-digital networks	sociodigital networks
+sockpuppet	sock puppets
+sockpuppets	sock puppets
+sockpuppets detection	sockpuppet detection
+sounds	sound
+source credibility	source credibility
+sources detection	source detection
+source	sources
+source of information	sources of information
+south asians	south asian
+south east asia	southeast asia
+spain.	spain
+spam bot detection	spambot detection
+spam bots	spambots
+spammers	spammer
+spearman's correlation	spearman correlation
+spillover effects	spillover effect
+sports	sport
+spreaders	spreader
+stacked bi-lstm	stacked bilstm
+stacked-ensemble	stacked ensemble
+stackelberg games	stackelberg game
+state space model	state-space model
+state space models	state-space model
+status seeking	status-seeking
+stereotype	stereotypes
+stimulus–organism–response	stimulus-organism-response
+stock markets	stock market
+story telling	storytelling
+strategic communications	strategic communication
+strategic narrative	strategic narratives
+strategy	strategies
+structural equation modeling (sem)	structural equation modeling
+structural feature	structural features
+student	students
+students' conceptions	students' conceptions
+subjective opinions	subjective opinion
+(inter)subjectivity	subjectivity
+subjectivities	subjectivity
+super spreaders	superspreaders
+super-spreaders	superspreaders
+supply chain disruptions	supply chain disruption
+support vector machine (svm)	support vector machine
+support vector machine(svm)	support vector machine
+support vector machines	support vector machine
+support vector machines (svm)	support vector machine
+support-vector machine	support vector machine
+svm	support vector machine
+svm (support vector machine)	support vector machine
+survey experiments	survey experiment
+sustainable development goal	sustainable development goals
+swin transformers	swin transformer
+sybils.	sybil
+sybil attacks	sybil attack
+sybils detection	sybil detection
+symptoms	symptom
+synthetic datasets	synthetic dataset
+synthetic images	synthetic image
+synthetic minority over-sampling technique (smote)	synthetic minority oversampling technique
+systems	system
+systematic literature review	systematic review
+systematic literature review (slr)	systematic review
+systematic reviews	systematic review
+systemic risks	systemic risk
+system thinking	systems thinking
+tabloids	tabloid
+technique	techniques
+technological advancements	technological advancement
+technological innovations	technological innovation
+technologies	technology
+technology acceptance model (tam)	technology acceptance model
+teen	teens
+telegram (software) platform	telegram
+telegram messenger	telegram
+telegram platform	telegram
+telegram bots	telegram bot
+temporal feature	temporal features
+temporal features (timex)	temporal features
+temporal graph neural networks (tgnns)	temporal graph neural networks
+temporal graph	temporal graphs
+temporal networks	temporal network
+term frequency inverse document frequency (tf-idf)	term frequency-inverse document frequency
+term frequency – inverse document frequency (tf-idf)	term frequency-inverse document frequency
+term frequency-inverse document frequency (tf-idf)	term frequency-inverse document frequency
+term frequency-inverse document frequency(tf-idf)	term frequency-inverse document frequency
+term frequency–inverse document frequency (tf-idf)	term frequency-inverse document frequency
+term-frequency-inverse document frequency (tf-idf)	term frequency-inverse document frequency
+term weight measures	term weight measure
+texts	text
+text classification (figure 1)	text classification
+text classifications	text classification
+texts classification	text classification
+text embedding	text embeddings
+text-mining	text mining
+textmining	text mining
+text pre-processing	text preprocessing
+text processing,	text processing
+text–image fusion	text-image fusion
+textual feature	textual features
+tf- idf	tf-idf
+tf-idf (term frequency-inverse document frequency)	tf-idf
+tf/idf	tf-idf
+tfidf	tf-idf
+tf–idf	tf-idf
+tfidf vectorization	tf-idf vectorization
+tf idf vectorizer	tf-idf vectorizer
+tf-idfvectorizer	tf-idf vectorizer
+tfidf vectorizer	tf-idf vectorizer
+tfidfvectorizer	tf-idf vectorizer
+theme	themes
+theory of planned behavior (tpb)	theory of planned behavior
+theory of planned behav⁃ ior	theory of planned behavior
+theory of planned behaviour (tpb)	theory of planned behaviour
+thinking styles	thinking style
+third person effect	third-person effect
+third-person effect (tpe)	third-person effect
+third-person effects	third-person effect
+third-person effects (tpe)	third-person effect
+third-person perceptions	third-person perception
+threats	threat
+“tiktok”	tiktok
+time-series analysis	time series analysis
+time series data	time-series data
+timelines	timeline
+topic models	topic model
+topic modelling	topic modeling
+topic-modelling	topic modeling
+topics modeling	topic modeling
+topic	topics
+torts	tort
+transfer learning(tl)	transfer learning
+transformer architectures	transformer architecture
+transformer-based architectures	transformer-based architecture
+transformer based model	transformer-based models
+transformer	transformers
+transformer model	transformers
+transformer models	transformers
+transformer models (bert)	transformers
+transformers model	transformers
+trending topics	trending topic
+trend	trends
+trends.	trends
+troll factories	troll factory
+troll	trolls
+trust in authorities	trust in authority
+trust building	trust-building
+(regimes of) truth	truth
+truths	truth
+truth effects	truth effect
+truth judgments	truth judgment
+truth seeker	truthseeker
+tweet-analysis	tweet analysis
+tweets classification	tweet classification
+tweets credibility	tweet credibility
+tweet	twitter
+tweets	twitter
+twitter (now x)	twitter
+twitter (x)	twitter
+twitter x	twitter
+twitter, x	twitter
+twitter/x	twitter
+x	twitter
+x (formerly twitter)	twitter
+x (twitter)	twitter
+x (twitter) platform	twitter
+x platform	twitter
+x-platform	twitter
+x/twitter	twitter
+twitter bot	twitter bots
+twitter conversations	twitter conversation
+x (twitter) data	twitter data
+twitter datasets	twitter dataset
+twitter sentiment analysis (tsa)	twitter sentiment analysis
+twitter social networks	twitter social network
+two-branch's network	two-branch network
+typologies	typology
+russia ukraine war	ukraine war
+russia-ukraine conflict	ukraine war
+russia-ukraine war	ukraine war
+russian war in ukraine	ukraine war
+russian-ukrainian war	ukraine war
+russian–ukrainian conflict	ukraine war
+russiaukraine war	ukraine war
+russia–ukraine conflict	ukraine war
+russia–ukraine war	ukraine war
+russo-ukrainian war	ukraine war
+russo–ukrainian war	ukraine war
+war in ukraine	ukraine war
+uncer-tainty	uncertainty
+under-resourced languages	under-resourced language
+undergraduate student	undergraduate students
+u-net	unet
+universities	university
+university student	university students
+urban–rural divide	urban-rural divide
+u.s	us
+u.s.	us
+u.s. election	us elections
+u.s. presidential election	us presidential election
+u.s. presidential elections	us presidential election
+us presidential elections	us presidential election
+u.s.a	usa
+user behaviors	user behavior
+users’ classification	user classification
+user comment	user comments
+user corrections	user correction
+user-credibility	user credibility
+user’s credibility	user credibility
+user embeddings	user embedding
+user feature	user features
+user interaction	user interactions
+user interfaces	user interface
+user interventions	user intervention
+user’s opinion	user opinion
+user profiles	user profile
+users’ responses	user responses
+- user stance	user stance
+user generated content	user-generated content
+user generated content (ugc)	user-generated content
+user-generated content (ugc)	user-generated content
+“user generated content”	user-generated content
+user-generated content (ugc) platform	user-generated content platforms
+user profile features (upf)	user-profile features
+user	users
+uses and gratification	uses and gratifications
+uses and gratification theory	uses and gratifications theory
+uses and gratifications theory (u&gt)	uses and gratifications theory
+vaccinations	vaccination
+vaccine	vaccination
+vaccines	vaccination
+vaccine communications	vaccine communication
+vaccination hesitancy	vaccine hesitancy
+vaccine reluctance	vaccine hesitancy
+vaccine sentiments	vaccine sentiment
+variational auto encoder	variational autoencoder
+variational autoencoder (vae)	variational autoencoder
+variational autoencoders	variational autoencoder
+vector space models	vector space model
+verified claims retrieval	verified claim retrieval
+vgg-16	vgg16
+vgg-19	vgg19
+videos	video
+video deepfakes	video deepfake
+video game	video games
+videogames	video games
+video platforms	video platform
+virtual community	virtual communities
+virtual community (vc)	virtual communities
+virtual economies	virtual economy
+virtual identity	virtual identities
+virtual social network	virtual social networks
+vision transformer (vit)	vision transformer
+vision transformers	vision transformer
+vision transformers (vits)	vision transformer
+vision language models	vision-language models
+vision-language model	vision-language models
+visuals	visual
+visual feature	visual features
+visual geometry group 16	visual geometry group16
+vos viewer	vosviewer
+voters	voter
+vulnerabilities	vulnerability
+wars	war
+war correspondents	war correspondent
+war crimes	war crime
+warning label	warning labels
+warning	warnings
+web3.0	web 3.0
+web archives	web archive
+web-platforms	web platforms
+web-scraping	web scraping
+web-technology	web technologies
+web sites	websites
+website	websites
+welfakedataset	welfake dataset
+well- being	well-being
+wellbeing	well-being
+whale optimization algorithms	whale optimization algorithm
+whatsapp groups	whatsapp group
+whistleblowers	whistleblower
+white supremacy‌	white supremacy
+white-supremacy	white supremacy
+wiki-leaks	wikileaks
+wildfire	wildfires
+women’s health	women's health
+word embedding (we)	word embedding
+word embeddings	word embedding
+word embeddings (word2vec, glove, fasttext)	word embedding
+word-embedding	word embedding
+wordembeddings	word embedding
+words embedding technique	word embedding techniques
+word n-grams	word n-gram
+word vectors	word vector
+world wide web (www)	world wide web
+xceptionnet	xception net
+xg boost	xgboost
+xlmroberta	xlm-roberta
+young people	youth
+youths	youth
+youth audiences	youth audience
+youtube comment	youtube comments
+adolescent	
+aged	
+article	
+behavioral research	
+case studies	
+case study	
+child	
+cross-sectional studies	
+cross-sectional study	
+digital age	
+female	
+human	
+humans	
+information use	
+interpersonal communication	
+male	
+memory	
+perception	
+perceptions	
+performance	
+questionnaire	
+questionnaires	
+real world	
+review	
+reviews	
+survey	
+surveys	
+young adult	

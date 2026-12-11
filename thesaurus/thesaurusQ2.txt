@@ -1,0 +1,63 @@
+label	replace by
+academic library	academic libraries
+agent-based model	agent-based modeling
+campaigns	campaign
+computational method	computational methods
+conspiracy theory	conspiracy theories
+contrastive learning (cl)	contrastive learning
+coordinated inauthentic behaviour	coordinated inauthentic behavior
+covid‐19	covid-19
+cross platform	cross-platform
+cross-platform information diffusion	cross-platform diffusion
+dataset.	dataset
+decision-making	decision making
+digital technology	digital technologies
+domain adaptation (da)	domain adaptation
+election	elections
+electoral campaigns	electoral campaign
+explainable artificial intelligence	explainable ai
+fake account	fake accounts
+far-right	far right
+generative artificial intelligence	generative ai
+graph neural network	graph neural networks
+graph neural networks (gnns)	graph neural networks
+heterogeneous graph neural networks (hgnns)	heterogeneous graph neural networks
+heterogeneous information network	heterogeneous information networks
+human computer interaction	human-computer interaction
+hybrid models	hybrid model
+influence operations	influence operation
+information dissemination	information diffusion
+information operations	information operation
+large language model	llm
+large language model (llm)	llm
+large language models	llm
+large language models (llms)	llm
+llms	llm
+multi-modal	multimodal
+multi-modal communication	multimodal communication
+narrative	narratives
+natural language processing (nlp)	natural language processing
+nlp	natural language processing
+online community	online communities
+platform	platforms
+randomforest	random forest
+retrieval-augmented generation (rag)	retrieval-augmented generation
+online social networks (osns)	social media
+social media networks	social media
+social media platforms	social media
+social network	social media
+social networks	social media
+social media analysis	social media analytics
+social media influencer	social media influencers
+social network analysis (sna)	social network analysis
+svm	support vector machine
+sustainable development goal	sustainable development goals
+systematic literature review	systematic review
+systematic literature review (slr)	systematic review
+transformer model	transformers
+twitter/x	twitter
+x	twitter
+russian–ukrainian conflict	ukraine war
+user-generated content (ugc)	user-generated content
+website	websites
+cross-sectional study	

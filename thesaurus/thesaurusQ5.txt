@@ -1,0 +1,19 @@
+label	replace by
+audience	audiences
+bot	bots
+counter-narrative	counter-narratives
+far-right	far right
+graphical interfaces	graphical interface
+human–agent interaction	human-agent interaction
+information operations	information operation
+large language model (llm)	llm
+large language models	llm
+large language models (llms)	llm
+multiplatform	multi-platform
+nano influencers	nanoinfluencers
+network	networks
+online platform	online platforms
+telegram x	telegram
+telegram channel	telegram channels
+x	twitter
+vector databases	vector database

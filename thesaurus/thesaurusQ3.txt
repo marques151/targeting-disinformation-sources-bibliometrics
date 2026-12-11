@@ -1,0 +1,71 @@
+label	replace by
+anti-vaccination movement	anti-vaccination
+antivaccination movement	anti-vaccination
+antivaccine	anti-vaccination
+communities	community
+conspiracy theory	conspiracy theories
+cnn	convolutional neural network
+convolution neural network	convolutional neural network
+corona virus	covid-19
+coronavirus	covid-19
+covid‐19	covid-19
+cryptocurrencies	cryptocurrency
+digital platform	digital platforms
+disasters	disaster
+echo chamber	echo chambers
+echo-chamber	echo chambers
+election	elections
+embedding	embeddings
+ensemble models	ensemble model
+fact checking	fact-checking
+fake news classification	fake news detection
+far right extremism	far-right extremism
+focus group	focus groups
+fringe platform	fringe platforms
+graph.	graph
+graph neural network	graph neural networks
+gratifications	gratification
+hate-speech	hate speech
+images	image
+influence operations	influence operation
+infodemics	infodemic
+information campaign	information campaigns
+information ex-traction	information extraction
+information operations	information operation
+isis	islamic state
+islamic state (is)	islamic state
+islamic state (isis)	islamic state
+latent profile analysis (lat)	latent profile analysis
+large language models	llm
+large language models (llm)	llm
+learning (artificial intelligence)	machine learning
+media ecosystem	media ecosystems
+medialinguistics	media linguistics
+n-grams	n-gram
+nlp	natural language processing
+networks analysis	network analysis
+network	networks
+platform	platforms
+protests	protest
+rumours	rumors
+russian federation	russia
+semantic embedding	semantic embeddings
+social bot	social bots
+online social networks	social media
+social media platform	social media
+social network	social media
+social networks	social media
+social media analysis	social media analytics
+support-vector machine	support vector machine
+telegram (software) platform	telegram
+telegram messenger	telegram
+telegram platform	telegram
+telegram bots	telegram bot
+topic modelling	topic modeling
+russian war in ukraine	ukraine war
+russian-ukrainian war	ukraine war
+war in ukraine	ukraine war
+vaccine	vaccination
+vaccine reluctance	vaccine hesitancy
+white supremacy‌	white supremacy
+case study	

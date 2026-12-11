@@ -1,6 +1,6 @@
 # Targeting Disinformation Sources: bibliometric supplementary material
 
-Supplementary material for the master's dissertation *Targeting Disinformation Sources: Tracking Hostile Networks from Telegram to Social Media* (Tiago Figueiredo Marques, Academia da Força Aérea, Sintra, 2026). It holds the Scopus search expressions and the VOSviewer thesaurus files of the bibliometric analysis reported in Chapter 2 and Appendices A and B of the dissertation.
+Supplementary material for the master's dissertation *Targeting Disinformation Sources: Tracking Hostile Networks from Telegram to Social Media* (Tiago Figueiredo Marques, Academia da Força Aérea, Sintra, 2026). It holds the Scopus search expressions and the VOSviewer thesaurus files of the bibliometric analysis (Chapter 2 and Appendices A and B of the dissertation), and four record-level tables that support Appendices A and C.
 
 ## Search expressions
 
@@ -26,6 +26,19 @@ Supplementary material for the master's dissertation *Targeting Disinformation S
 | `thesaurusQ4.txt` | 1 | 1 | 1 | 0 |
 | `thesaurusQ5.txt` | 18 | 18 | 16 | 0 |
 
+## Appendix tables
+
+`appendix_tables/` holds four record-level tables, in UTF-8 CSV, whose summaries are reported in the dissertation. Each keeps the table number it is cited under.
+
+| File | Content | Rows | Summary in the dissertation |
+|---|---|---:|---|
+| `A2_messenger_records.csv` | Q1 records matching the media block only through the truncated term messenger*, with the sense of the term | 38 | Section 2.7 and Appendix A |
+| `A6_q5_screening.csv` | Screening of the 50 records retrieved only by the retrieval-control query (Q5) | 50 | Chapter 2 and Appendix A |
+| `A7_eligibility_academic_records.csv` | Eligibility decision for the 32 academic records screened against the inclusion criteria of the qualitative corpus | 32 | Chapter 3 and Appendix A |
+| `C4_disarm_correspondence.csv` | Correspondence between the 22 TTPs of the taxonomy and the techniques of the DISARM Red Framework, version 1.6.1 | 22 | Section 3.6 and Appendix C |
+
+Record titles and bibliographic data are as indexed by Scopus. DISARM technique identifiers and names are those of the DISARM Red Framework (DISARM Foundation, CC BY-SA 4.0).
+
 ## Reproducing a map
 
 1. Run the query in Scopus and export its records as CSV, with the bibliographic information and the author keywords.
@@ -42,4 +55,4 @@ Marques, T. F. (2026). *Targeting disinformation sources: Tracking hostile netwo
 
 ## License
 
-The search expressions and thesaurus files are released under the Creative Commons Attribution 4.0 International License (`LICENSE`).
+The search expressions, thesaurus files and appendix tables are released under the Creative Commons Attribution 4.0 International License (`LICENSE`).

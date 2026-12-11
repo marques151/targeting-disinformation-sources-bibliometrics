@@ -1,0 +1,51 @@
+No.,Year,Title,Class,Reason
+1,2017,"Expert system for remote process automation in multiplatform servers, through human machine conversation",Not relevant,"Chatbot for server automation; ""multiplatform"" in a software sense."
+2,2017,"Multiplatform Career Guidance System Using IBM Watson, Google home and telegram: A user experience and usability evaluation",Not relevant,Career-guidance chatbot; Telegram used as an interface.
+3,2019,A chatbot as an environment for carrying out the group decision making process,Not relevant,Chatbot for group decision making; no information-sharing dynamics.
+4,2019,A perspective on wireless M-bus for smart electricity grids,Not relevant,Wireless metering protocol; unrelated to social media.
+5,2020,A study on the decryption methods of telegram X and BBM-Enterprise databases in mobile and PC,Not relevant,Digital forensics of messenger databases.
+6,2020,Devices control and monitoring on the production level using wonderware platform,Not relevant,Industrial device monitoring; unrelated to social media.
+7,2020,Supporting english as a second language (ESL) teachers' professional development through multi-platforms' online affinity space,Not relevant,Teacher professional development on online platforms.
+8,2020,Using a Multiplatform Chatbot as an Online Tutor in a University Course,Not relevant,Educational chatbot used as a tutor.
+9,2021,"Developing of Middleware and Cross Platform Chat Application Study Case: Telegram, LINE",Not relevant,Middleware for cross-platform chat applications (software engineering).
+10,2021,Development of a chatbot using machine learning algorithms to automate educational processes,Not relevant,Educational chatbot based on machine learning.
+11,2021,TeleML: Deploying Trained Machine Learning Models in Cross-Platform Applications,Not relevant,Deployment of machine-learning models in cross-platform applications.
+12,2022,"Demarcating Patriotic Science on Digital Platforms: Covid-19, Chloroquine and the Institutionalisation of Ignorance in Brazil",Potentially relevant,Bolsonarist promotion of chloroquine on digital platforms; health misinformation without explicit phenomenon-block terms.
+13,2022,Framing of pre-election political situation in the Telegram channel discourse,Not relevant,"Framing in a single Telegram channel; ""cross-platform"" describes the messenger, not movement between platforms."
+14,2022,Local Digital Media in the Struggle for the Attention of the Audience in a Changing Media Landscape of Belarus,Not relevant,Audience strategies of local media; no information manipulation.
+15,2023,Did COVID-19 Blur Partisan Boundaries? A Comparison of Partisan Affinity and Source Heterophily in Online Alternative News-Sharing Networks Before and During the COVID-19 Pandemic,Potentially relevant,Cross-platform alternative-news communities; addresses news sharing rather than manipulation as such.
+16,2023,IT Slang Analysis System,Not relevant,IT slang analysis system.
+17,2023,"Internet sourcing and unsafe use of controlled drugs (opioids, sedatives and GABA drugs) in the UK: An in depth case study of consumer dynamics during COVID-19",Not relevant,Online sourcing of controlled drugs; public-health focus.
+18,2023,Online Platform as a Discourse Factor of Virtual Communities,Potentially relevant,Comparison of Russian community discourse on VK and Telegram; no manipulation focus.
+19,2023,Strategies of Interaction with the Audience of Belarusian Regional Media in Messengers,Not relevant,Regional media audience engagement on Telegram.
+20,2023,"The Spectacle of ""Patriotic Violence"" in Romania: Populist Leader George Simion's Mediated Performance",Potentially relevant,Multiplatform populist communication; manipulation not the object of study.
+21,2024,ROSIC: Enhancing secure and accessible robot control through open-source instant messaging platforms,Not relevant,Robot control through instant-messaging platforms.
+22,2024,Social Media and Radicalization: An Affordance Approach for Cross-Platform Comparison,Potentially relevant,"Affordances of Telegram, WhatsApp and X for radicalization; comparative rather than movement-oriented."
+23,2025,Autonomous AI Agents for Multi-Platform Social Media Marketing: A Simultaneous Deployment Study,Not relevant,AI agents for multi-platform marketing.
+24,2025,Cryptocurrencies from Mainstream to Fringe Platforms: Media Manipulation and Deceptive Schemes on Facebook and Telegram,Clearly relevant,"Coordinated schemes channeling users from Facebook to Telegram; uses ""media manipulation"", which is outside block A."
+25,2025,Decoupled agendas under repression: Social media and state media during COVID-19 in Iran,Potentially relevant,"Agenda-setting across Twitter, Telegram, Instagram and state media in Iran."
+26,2025,Detecting Presence Of Malicious Hub in MIMI Protocol for Cross-Platform Messaging Interoperability,Not relevant,Security of a cross-platform messaging interoperability protocol.
+27,2025,Drilling a Telegram-YouTube Pipeline: Cross-Platform Affordances of German Anti-Government Extremist Networks,Clearly relevant,Telegram-YouTube pipeline in German anti-government extremist networks.
+28,2025,Echo Chambers of Digital Harm: Insights Into Layered Affordances From India and South Korea,Potentially relevant,Layered multiplatform affordances enabling the spread of misogynistic narratives.
+29,2025,Emulator Forensics Investigation Model (EFIM),Not relevant,Emulator forensics model.
+30,2025,Implementation of Least Significant Bit Steganography using the RSA Algorithm in a Telegram Bot,Not relevant,Steganography in a Telegram bot.
+31,2025,Platform Polarization Do Alternative Platforms Drive Discursive Polarization?,Clearly relevant,"Same URLs shared across seven platforms, including Telegram; polarization on alternative platforms."
+32,2026,"A RAG-Based Multi-Platform Medical Information Assistant Using Large Language Models with Vector Embeddings, Real-Time Knowledge Updates, and Emergency Detection",Not relevant,Multi-platform medical information assistant.
+33,2026,Alt-tech in Spain: Mapping the Spanish far-right ecosystem on Telegram,Potentially relevant,Spanish far-right Telegram ecosystem (alt-tech); cross-platform links not central.
+34,2026,Artificial Intelligence as a Tool for Transforming Digital Communication in Regional Newsrooms,Not relevant,AI in regional newsrooms.
+35,2026,"Churn, hubs and hybrid fulfilment: Link-tracing Telegram drug-market ecologies from London and Warsaw",Not relevant,Telegram drug-market ecologies; criminal markets rather than information manipulation.
+36,2026,Cross Universal Messaging Bridge For Cross Platform Communication,Not relevant,Cross-platform messaging bridge (software).
+37,2026,Cross-Platform Narrative Prediction: Leveraging Platform-Invariant Discourse Networks,Clearly relevant,Prediction of narratives across platforms through platform-invariant discourse networks.
+38,2026,"Despicable ""we"": Anti-mainstream reputation in the Italian Telegramsphere",Clearly relevant,"Telegram used as a hub for oppositional and conspiratorial narratives, combined with mainstream services."
+39,2026,Examining Generational Influence in Online Toxicity: Context-Dependent Patterns in Health and Political Discourse,Potentially relevant,Toxicity in Reddit health and Telegram political discourse; cross-platform comparison of toxicity.
+40,2026,Features of Microblogging as a Tendency in Influencer Marketing on the Russian Digital Communications Market,Not relevant,Microblogging in influencer marketing.
+41,2026,"Framing Extremist Narratives: A Multi-Stage Computational Analysis of Discourse Structures, Emotional Mobilization, and Cross-Platform Migration",Potentially relevant,"Extremist narratives across Twitter/X, Telegram, Gab and forums; semantic cross-platform matching."
+42,2026,Glocalizing the manosphere: A cross-platform analysis of Spanish manfluencer Amadeo Llados,Potentially relevant,Cross-platform analysis of a manosphere influencer.
+43,2026,JobHunt Agent: An Intelligent Agentic AI for Automated Job Discovery and Filtering,Not relevant,Agentic AI for job discovery.
+44,2026,Link-Traced Amplification: How Telegram Redistributes YouTube Political Content at Scale,Clearly relevant,Telegram redistribution of YouTube political content at scale.
+45,2026,Multi-platform research in the light of technology affordances: Networks of the far right in Germany,Potentially relevant,German far-right networks on five platforms including Telegram; structural comparison.
+46,2026,Optimizing Focal Toxic Structure Selection for Social Network Disruption: A WFSA-Integer Programming Approach,Not relevant,Network disruption optimization.
+47,2026,Self-consistency and Graph-based Filtering to Enhance Synthetic Arabic SMS Generation for Smishing Detection,Not relevant,Synthetic SMS generation for smishing detection.
+48,2026,The Imitation Game: Using Large Language Models to Disrupt Chinese Chat-Based Cybercrime,Not relevant,LLMs against chat-based cybercrime.
+49,2026,Unveiling user activities on instant messaging platforms: A study of activity fingerprinting through traffic analysis and machine learning techniques,Not relevant,Activity fingerprinting of instant-messaging traffic.
+50,2026,What Happens When You Follow the Link? Cross-Platform Content Alignment in the X-to-Telegram Referral Ecosystem,Clearly relevant,Content alignment in the X-to-Telegram referral ecosystem.
